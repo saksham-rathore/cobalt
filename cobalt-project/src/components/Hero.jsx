@@ -4,7 +4,7 @@ import { FiArrowDown } from "react-icons/fi";
 const Hero = () => {
   return (
     <>
-      <div className="text-white text-center mt-40 text-6xl font-bold leading-small">
+      <div className="text-white text-center mt-40 text-6xl font-bold leading-small mask-b-from-0% mask-b-to-150%">
         Unleash the power of
         <br /> <span className="text-6xl">intuitive finance</span>
       </div>
